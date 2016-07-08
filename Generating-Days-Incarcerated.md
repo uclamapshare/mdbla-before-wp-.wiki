@@ -11,5 +11,5 @@
  
   Everything else is given a value of 0.
 
-3.  We then copied and pasted the values of the "DaysIncarcerated" column. 
-4.  Next, we did a "Find and Replace" to make sure that any "#VALUE!" was removed.
+We then copied and pasted the values of the "DaysIncarcerated" column. 
+Next, we did a "Find and Replace" to make sure that any "#VALUE!" was removed.
