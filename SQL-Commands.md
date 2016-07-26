@@ -84,8 +84,9 @@
 	sum(b._charge_i) as _charge_i,
 	sum(b._charge_f) as _charge_f,
 	sum(b._charge_d) as _charge_d,
-
-
+	sum(b._cost) as _cost,
 	slug
+
 	FROM lasd_2010_2015_bookings as b
+	WHERE _jaildays < 1825 /* 5 years */
 	GROUP BY b.slug
