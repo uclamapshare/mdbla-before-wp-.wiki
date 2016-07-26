@@ -62,9 +62,30 @@
 
 
 /*
-	add summarized data to neighborhoods
+	Add summarized data to neighborhoods
 */
 
-	SELECT sum(b._jaildays) as _jaildays,slug
-	FROM lasd_2010_2015_bookings_copy as b
+
+	SELECT 
+	sum(b._jaildays) as _jaildays,
+	sum(b._sex_m) as _sex_m,
+	sum(b._sex_f) as _sex_f,
+	sum(b._race_w) as _race_w,
+	sum(b._race_p) as _race_p,
+	sum(b._race_o) as _race_o,
+	sum(b._race_j) as _race_j,
+	sum(b._race_i) as _race_i,
+	sum(b._race_h) as _race_h,
+	sum(b._race_f) as _race_f,
+	sum(b._race_c) as _race_c,
+	sum(b._race_b) as _race_b,
+	sum(b._charge_o) as _charge_o,
+	sum(b._charge_m) as _charge_m,
+	sum(b._charge_i) as _charge_i,
+	sum(b._charge_f) as _charge_f,
+	sum(b._charge_d) as _charge_d,
+
+
+	slug
+	FROM lasd_2010_2015_bookings as b
 	GROUP BY b.slug
