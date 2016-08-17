@@ -1,7 +1,7 @@
 
 lasd_2010_2015_bookings2
 
-_noreleasedate 0 untouched
+
 | noreleasedate      | Code | Detail|
 | ------------- | ------------- | ----- |
 | _noreleasedate      | 0 | untouched|
