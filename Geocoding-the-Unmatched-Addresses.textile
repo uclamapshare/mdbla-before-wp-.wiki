@@ -1,12 +1,13 @@
 We have 72,613 addresses from the LASD data that isn't gecoded. I exported the fields labeled booking number, home address, city, state and zip the later 4 are necessary to run the script while the booking number is key to joining the results to the addresses we've already geocoded. Dan gave me her python script which uses the ESRI api geocoder. Yoh helped modify the script to ensure that the output give the geocoded address, original address, lat, long, and score.
 Here is python script:
+bc.
 
 import json
 import arcpy, urllib, urllib2, json, os
 import csv
 
-# change
-# inputFile = r'W:\IOES_Data\PIER_Data\Utilities\Fall2015CPUC_Data\geocoding\sce\street_res\input\inputSCE.csv'
+ #change
+  inputFile = r'W:\IOES_Data\PIER_Data\Utilities\Fall2015CPUC_Data\geocoding\sce\street_res\input\inputSCE.csv'
 inputFile = r'C:\Users\jcineus\Downloads\LASD_Bookings_Unmatched.csv'
 
 
@@ -20,7 +21,7 @@ def callEsriApi(address,city,region,postal):
 	if(len(data["candidates"]) > 0):
 		print ("found "+ str(len(data["candidates"])))
 		# matched addressed
-		addressMatched =  data["candidates"][0]["address"]
+		addressMatched =  data["candidates"] [0] ["address"]
 		print addressMatched
 
 		#getting the lat/lngs of the matched addressed
@@ -45,7 +46,7 @@ def callEsriApi(address,city,region,postal):
 
 def getAddress():
 	rownum = 0
-#    with open(r'W:\IOES_Data\PIER_Data\Utilities\Fall2015CPUC_Data\geocoding\sce\street_res\input\resultFromInputSCE.csv', 'w') as csvfile:
+   #with open(r'W:\IOES_Data\PIER_Data\Utilities\Fall2015CPUC_Data\geocoding\sce\street_res\input\resultFromInputSCE.csv', 'w') as csvfile:
 
 	with open(r'C:\Users\jcineus\Downloads\LASD_Bookings_Unmatched_ESRIOnline2.csv', 'w') as csvfile:
 		# headers
