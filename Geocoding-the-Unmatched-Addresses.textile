@@ -1,7 +1,7 @@
-We have 72,613 addresses from the LASD data that isn't gecoded. I exported the fields labeled booking number, home address, city, state and zip the later 4 are necessary to run the script while the booking number is key to joining the results to the addresses we've already geocoded. Dan gave me her python script which uses the ESRI api geocoder. Yoh helped modify the script to ensure that the output gives the geocoded address, original address, lat, long, and score.
+<pre><code></code></pre>We have 72,613 addresses from the LASD data that isn't gecoded. I exported the fields labeled booking number, home address, city, state and zip the later 4 are necessary to run the script while the booking number is key to joining the results to the addresses we've already geocoded. Dan gave me her python script which uses the ESRI api geocoder. Yoh helped modify the script to ensure that the output gives the geocoded address, original address, lat, long, and score.
 Here is python script:
 
-
+<pre><code>
 import json
 import arcpy, urllib, urllib2, json, os
 import csv
@@ -83,3 +83,4 @@ def main():
 
 if __name__ == "__main__":
 	main()
+</code></pre>
