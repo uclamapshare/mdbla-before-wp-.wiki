@@ -1,4 +1,4 @@
-Welcome to the mdbla wiki!
+Welcome to the Million Dollar Hoods Wiki!
 
 ## Formula to calcultate cost of incarceration
 
