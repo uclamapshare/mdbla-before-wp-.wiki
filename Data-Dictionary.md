@@ -15,3 +15,15 @@ lasd_2010_2015_bookings2
 | _sex_m      | 1| male |
 | _sex_f | 0|  not female|
 | _sex_f      | 1| female |
+| _race_ o   | 0|  untouched|
+| _race_ o     | 0|  untouched|
+| _race_ b     | 0|  untouched|
+| _race_  b    | 0|  untouched|
+| _race_ w     | 0|  untouched|
+| _race_ w    | 0|  untouched|
+| _race_      | 0|  untouched|
+| _race_      | 0|  untouched|
+| _race_      | 0|  untouched|
+| _race_      | 0|  untouched|
+| _race_      | 0|  untouched|
+| _race_      | 0|  untouched|
